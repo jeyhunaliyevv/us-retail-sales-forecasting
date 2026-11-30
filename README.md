@@ -1,5 +1,6 @@
 # US Retail Sales Forecasting
 
+
 An independent time-series forecasting portfolio project comparing four methods for predicting monthly US retail sales: **Seasonal Naive, SARIMA, Prophet, and XGBoost**.
 
 ## Business question
